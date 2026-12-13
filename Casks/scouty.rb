@@ -1,9 +1,9 @@
 cask "scouty" do
   arch arm: "-arm64"
 
-  version "1.0.0"
-  sha256 arm:   "c3de0f4e38f3eb09df0ce87d4e4c17ff94492f325fc46f0bd642e7bbd3702fdd",
-         intel: "f2cca1a7f43c5c8e847f48b5aaada48bf5613283d566f46e53644538c1bf148d"
+  version "1.0.1"
+  sha256 arm:   "e71145b0f76502697f837216743e63a1898db2beee1190b21ff3f7bc56077d0a",
+         intel: "566eb48adb635fb399c57cfac08d3716837646aa39a7f9a531e6c377c3ee5ec1"
 
   url "https://scoutyapp.it/download/desktop/Scouty-#{version}#{arch}.dmg"
   name "Scouty"
